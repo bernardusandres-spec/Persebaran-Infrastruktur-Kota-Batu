@@ -1,0 +1,2720 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RSUD Karsa Husada Batu",
+        "alamat": "Jl. Ahmad Yani No.11-13",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52347045134503, -7.872105437569565]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RS Bhayangkara Hasta Brata",
+        "alamat": "Jalan Raden Ajeng Kartini No. 1",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52376587664156, -7.8715440932031955]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RSIA Haji",
+        "alamat": "Jalan Agus Salim No. 35",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52836287791153, -7.879623142039365]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RS dr Etty Asharto",
+        "alamat": "Jalan Sajid No. 44",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5116736644177, -7.868346443524781]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RS Baptis Batu",
+        "alamat": "Jalan Raya P. Sudirman/Raya Tlekung No. 1",
+        "kelurahan": "Tlekung",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53823155081011, -7.906163036110743]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "RS Punten",
+        "alamat": "Jalan Kenanga No. 300",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Rumah Sakit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53051227791153, -7.839020471377784]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Puskesmas Batu",
+        "alamat": "Jl. Samadi No.71",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51403964907702, -7.871115600445393]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Puskesmas Sisir",
+        "alamat": "Jl. H. Sultan Hasan Jl. Sutan Hasan Halim",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5347470955427, -7.871167120336633]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Puskesmas Beji",
+        "alamat": "Jl. Ir. Soekarno No.30",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54351222408035, -7.88794877300698]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Puskesmas Junrejo",
+        "alamat": "Jl. Pronoyudo No.30",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5782069644177, -7.91228166611273]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Puskesmas Bumiaji",
+        "alamat": "Jl. Raya Pandanrejo No.43",
+        "kelurahan": "Pandanrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Puskesmas"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53954893757404, -7.8643352452910165]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Pratama Margi Rahayu",
+        "alamat": "Jl. Panglima Sudirman No.91",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51587199524475, -7.867983373688238]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Al Izzah",
+        "alamat": "Jl. Indragiri Gg. 6",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50532653572624, -7.857803786437114]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Pratama Arsa Medika",
+        "alamat": "Jl. Imam Bonjol Jl. Hasannudin No.64",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53264001058625, -7.856673492255537]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Mega Health Clinic",
+        "alamat": "Jl. Hasanudin No.17",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51041847214238, -7.871103507129398]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Pratama NU",
+        "alamat": "Jl. Agus Salim No.21 - 23",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52750723757403, -7.87250180406436]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Polres Batu (Poliklinik Urkes)",
+        "alamat": "Jl. AP. III Katjoeng Permadi No.16",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55422089524524, -7.904742808085527]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik Pusdik Arhanud",
+        "alamat": "Jl. Ksatrian Arhanud (Pusdik Arhanud)",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.58209705324835, -7.895912694986832]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Klinik dr. Sri Rahati",
+        "alamat": "Jl. Samadi No.25",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Kesehatan",
+        "sub_kategori": "Klinik Pratama"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51333030708587, -7.870558049064674]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MAN KOTA BATU",
+        "alamat": "Jl. Pattimura No.25 Batu",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53788815813058, -7.8826538253694105]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MAS 01 MA`ARIF BATU",
+        "alamat": "Jl Gondorejo No 1044 Rt. 2 Rw. 11 Oro Oro Ombo Batu",
+        "kelurahan": "Oro-Oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5365952779103, -7.893577592350741]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SLB EKA MANDIRI BATU",
+        "alamat": "Jl. Terusan Kasiman",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51905813415055, -7.871661054135124]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAN 1 BATU",
+        "alamat": "Jl. Kh. Agus Salim 57 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52787743600179, -7.878735423630206]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS AL-IZZAH BATU",
+        "alamat": "Jalan Indragiri Gg. Pangkur No.78",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50267148010263, -7.857151120552757]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS IMMANUEL BATU",
+        "alamat": "Jl. Wukir No. 3 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53554083415062, -7.8781858964295335]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS ISLAM BATU",
+        "alamat": "Jl. Mustari No. 07 Batu",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5236098071658, -7.87555961170246]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS ISLAM HASYIM ASY ARI BATU",
+        "alamat": "Jl. Semeru 22 B Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52789898018108, -7.869936947582791]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS KATOLIK YOS SUDARSO BATU",
+        "alamat": "Jl. Panglima Sudirman No. 67 Batu",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51909896483745, -7.868773447106656]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS MUHAMMADIYAH 3 BATU",
+        "alamat": "Jl. Cemara Kipas No. 122",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52569123600134, -7.8514774682910895]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAS PGRI BATU",
+        "alamat": "Jl. Imam Bonjol Iii / 9 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52967226668876, -7.877841740507421]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKN 1 BATU",
+        "alamat": "Jl. Bromo No.11 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52721537832988, -7.867531979545528]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKN 3 BATU",
+        "alamat": "Terusan Metro - Dusun Santrean",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51889016483715, -7.851939001337197]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS 17 AGUSTUS BATU",
+        "alamat": "Jl.Ir. Soekarno No. 1 Beji Kota Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53286679367369, -7.892997339529287]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS BRAWIJAYA BATU",
+        "alamat": "Jl. Sudarno No. 26 Batu",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52065278018097, -7.873378982838206]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS ISLAM BATU",
+        "alamat": "Jl. Barat Stadion Brantas",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52567270901707, -7.877345712663228]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS MAARIF",
+        "alamat": "Jl. Panderman No 26",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52887530006159, -7.870884877980559]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS MUHAMMADIYAH 1 BATU",
+        "alamat": "Jl. Welirang No. 17 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53360432250923, -7.872209837623007]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS PUTIKECWARA BATU",
+        "alamat": "Jl. Panglima Sudirman No.91c",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51588649367328, -7.868180507735504]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MA AL IRSYAD TENGARAN 7 KOTA BATU",
+        "alamat": "Jalan Mojowarno No 63 Rt/Rw 020/003",
+        "kelurahan": "Mojorejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.56096554949443, -7.898300278054484]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MAS BILINGUAL",
+        "alamat": "Jalan Pronoyudo Dadaprejo Junrejo Kota Batu",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.57916574949456, -7.912471458288265]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMAN 2 BATU",
+        "alamat": "Jl. Hasanudin Junrejo",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5538920513456, -7.905855247458415]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS BHINEKA TUNGGAL IKA INDONESIA",
+        "alamat": "Jl. Raya Junrejo No 3",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.57916574949456, -7.912471458288265]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS EDITH BATU",
+        "alamat": "Jl. Ir. Soekarno No. 133",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55596079513658, -7.896388011837284]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS Kesehatan Amanah Husada",
+        "alamat": "Jl. Patimura No. 20 Kel. Junrejo Kec. Junrejo Kota Batu",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55926116484322, -7.9027423071802305]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SLB NEGERI",
+        "alamat": "Jalan Masjid Gang Lapangan",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53778709935564, -7.853922294726985]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMA AL HIKMAH BOARDING SCHOOL BATU",
+        "alamat": "Jl. Raya Giripurno No. 145",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55996736942897, -7.853940624366944]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMA Negeri 3",
+        "alamat": "Jl. Joko Bundu",
+        "kelurahan": "Sumbergondo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53004476422969, -7.834511606308894]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKN 2 BATU",
+        "alamat": "Jl. Raya Pandanrejo 39 A Pandanrejo",
+        "kelurahan": "Pandanrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54037699367866, -7.864011699963499]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMKS WIYATA HUSADA",
+        "alamat": "Jl. Kenanga No. 300",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMA sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5305387430517, -7.838907370225686]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "Sekolah Rakyat Menengah Pertama 14 Batu",
+        "alamat": "Jl. Trunojoyo No. 93 Songgokerto, Kec. Batu, Kota Batu, Jawa Timur",
+        "kelurahan": "Songgokerto",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50155059396542, -7.865025370724707]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP AHMAD YANI",
+        "alamat": "Jl. Wukir VII",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5431295931545, -7.876811336084002]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP AL IZZAH BATU",
+        "alamat": "Jl. Indragiri GG Pangkur NO 78",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50270952742088, -7.857353386784124]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP Al Izzah Leadership School",
+        "alamat": "Jl Indragiri Gg. Pangkur",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50383354720799, -7.858157800951869]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP DARUSH SHOLIHIN",
+        "alamat": "Jl. Suropati 139",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51226276858367, -7.873308451548178]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP IMMANUEL",
+        "alamat": "Jl. Wukir 03",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53560753943935, -7.878909619434962]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP ISLAM 01",
+        "alamat": "Jl. Wr. Supratman 6",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52797336320003, -7.873058344665133]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP K WIDYATAMA",
+        "alamat": "Jalan Panglima Sudirman No. 59",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51874990213554, -7.870025271368098]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP MAARIF BATU",
+        "alamat": "",
+        "kelurahan": "Oro-Oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53462525062457, -7.893756413553082]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP MUHAMMADIYAH 02",
+        "alamat": "Jl. Bukit Berbunga 175",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5281722471158, -7.846417583647102]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP MUHAMMADIYAH 08",
+        "alamat": "Jl. Welirang 17",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53112147741203, -7.873156627851067]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP MUSLIM CENDEKIA",
+        "alamat": "Jl. Wukir Gang Pondok RT 02 RW 04",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54449128082841, -7.878681763321057]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 01 BATU",
+        "alamat": "Jl. KH. Agus Salim 55",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5280211178617, -7.878172843209387]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 02 BATU",
+        "alamat": "",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52728357046692, -7.8673684450960515]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP PGRI 01",
+        "alamat": "Jl. Arjuno 40 E Kota Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53081455824959, -7.868957790274971]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP RADEN FATAH",
+        "alamat": "Jalan Bukit Berbunga 261",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52808895922882, -7.842915236631304]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP TAMANSISWA",
+        "alamat": "Jl. Kh Agus Salim 45 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52746644082832, -7.8753332448314275]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMPN SATU ATAP PESANGGRAHAN 2",
+        "alamat": "Jl. Cempaka Atas No 01",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50132965831526, -7.8838550257148565]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MTSS HASYIM ASYARI",
+        "alamat": "Jl. Semeru 22 Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52831441160991, -7.869664958927938]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MTSS SA AL HIDAYAH",
+        "alamat": "Jl. Patimura Gg. Vi Glonggong",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53812428103767, -7.886421190995656]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP AS SALAM",
+        "alamat": "Jl. Ir Soekarno gang Makam No.30 RT3 RW 4",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54930174427558, -7.8896747165619106]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP DIPONEGORO JUNREJO BATU",
+        "alamat": "Jl. Raya Junrejo 3",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55757126411079, -7.91113835060772]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP MAFATIHUL MUHTADIN",
+        "alamat": "Jl. Pandawa II Rt 14 Rw 03 Mojorejo Pendem Junrejo Kota Batu",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5803678876644, -7.905085939562719]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 03 BATU",
+        "alamat": "Jl. Ir Soekarno No 8",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54420191621914, -7.8883902798881635]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 07",
+        "alamat": "Jalan Dr. Soetomo",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.56766029051107, -7.909923805049258]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP SOLAIMAN",
+        "alamat": "Jl. Ir. Soekarno No.133 PO. Box 2 Beji Kec. Junrejo Kota Batu",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55592886988833, -7.896366378342869]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MTSN KOTA BATU",
+        "alamat": "Jl Pronoyudo No 4b Areng-Areng Kelurahan Dadaprejo",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.57940780735292, -7.911619191137247]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MTSS AL IRSYAD TENGARAN 7 KOTA BATU",
+        "alamat": "Jl. Mojowarno No 63",
+        "kelurahan": "Mojorejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5610087013222, -7.898489878178027]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MTSS NURUL HUDA",
+        "alamat": "Jln. Arjuno Sabrangbendo Giripurno Bumiaji",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.56001667555796, -7.862264934238807]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP AL-HIKMAH BOARDING SCHOOL BATU",
+        "alamat": "Jl. Raya Giripurno 145",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55996348195467, -7.853935916549152]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP ARJUNO",
+        "alamat": "Jl. Raya Wonorejo",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52245046730802, -7.798893450304838]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP ISLAM ABU GHONAIM",
+        "alamat": "Jl. Abdul Ghonaim NO. 37",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53635119724595, -7.856776176486582]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 04 BATU",
+        "alamat": "Jln. Diponegoro X / No.18 RT.4 RW.1 Tulungrejo, Kec. Bumiaji",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5312701085164, -7.823003755565651]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 05 BATU",
+        "alamat": "Dsn. Lemah Putih",
+        "kelurahan": "Sumber Brantas",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53041996909934, -7.769428390063382]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP NEGERI 06 BATU",
+        "alamat": "Jl. Raya Giripurno 284",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.56211697212957, -7.867295538526262]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMP PGRI 02 BATU",
+        "alamat": "Jalan Kastubi Nomor 03 Kajar",
+        "kelurahan": "Pandanrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53649202947078, -7.863543560775984]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SMPN SATU ATAP GUNUNGSARI 04",
+        "alamat": "Jl. Argomulyo No. 20 Brau",
+        "kelurahan": "Gunungsari",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SMP sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.70220687505484, -8.047975207113806]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS AL-HIDAYAH",
+        "alamat": "Jl.Pattimura Gg.Vi",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53822796096495, -7.886875967446457]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS ALAM LUQMAN AL HAKIM",
+        "alamat": "Jl. Indragiri Vi Sumberejo",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50744409975049, -7.857498456887112]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS BAITURROHMAH",
+        "alamat": "Jalan Darsono No.29",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5176165876708, -7.873200826496929]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS BUSTANUL ULUM",
+        "alamat": "Jl. Cempaka No. 25 Pesanggrahan Batu",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50819910928713, -7.873498666565062]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS DARUL ULUM",
+        "alamat": "Jl. Lahor 251",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5188397383353, -7.865695727106981]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS IHYAUL ULUM",
+        "alamat": "Jl. Wukir Gg Iv",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53752668123919, -7.8776340924307755]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS MIFTAHUL ULUM",
+        "alamat": "Jl. Dorowati 01",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53064349536506, -7.871132489004855]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS MIFTAHUL ULUM Kampus 1",
+        "alamat": "Jl. Kh. Agus Salim 06 Sisir Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52773871717454, -7.872230604389695]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS TARBIYATUL ULUM",
+        "alamat": "Jl. Wukir Gang Vii Temas",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54295935490333, -7.876873418987949]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD CITRA BUNDA",
+        "alamat": "Jl. Sudiro 12",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52634499519849, -7.873652683498918]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD IMMANUEL",
+        "alamat": "Jl. Wukir Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53552983572692, -7.878154357960422]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD INTEGRAL AL-FATTAH",
+        "alamat": "Jl. Cemara Intan Gg. II Kampung Ladu RT.04,RW.03",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.529113922232, -7.855152085217923]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD ISLAM AL HUDA",
+        "alamat": "Jl. Abdul Gani Atas",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51605553715811, -7.878426766142371]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD ISLAM CAHAYA SUNNAH",
+        "alamat": "Jl. Abdul Rahman No. 7",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52226169284778, -7.872157806866189]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD K SANG TIMUR",
+        "alamat": "Jl. Panglima Sudirman 59A",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51942452223227, -7.869112219442924]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD MUHAMMADIYAH 04 BATU",
+        "alamat": "Jl. Welirang 17",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53086989339724, -7.872875154850127]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD MUSLIM CENDEKIA",
+        "alamat": "Jl. Imam Bonjol Gg.2 No. 6A RT.01 RW.01",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53073113572692, -7.878491913279884]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI NGAGLIK 01",
+        "alamat": "Jl. Abdul Rahman 23",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52081292223231, -7.872403310005184]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI NGAGLIK 03",
+        "alamat": "Jl. Abdul Gani IV / 29",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51927802223236, -7.876285939710413]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI NGAGLIK 04",
+        "alamat": "Jl. Darsono Barat 27",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5159893492213, -7.8704430534179535]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI NGAGLIK 2",
+        "alamat": "Jl. Ikhwan Hadi No. 41",
+        "kelurahan": "Ngaglik",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5204905933972, -7.872841082535171]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI ORO ORO OMBO 03",
+        "alamat": "Jl. Tvri Rt 03 Rw 10 Dresel",
+        "kelurahan": "Oro-Oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52294376456251, -7.905523920389421]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI ORO-ORO OMBO 01",
+        "alamat": "Jl. Raya Oro-oro Ombo",
+        "kelurahan": "Oro-Oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53336076500706, -7.890727354668441]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI ORO-ORO OMBO 02",
+        "alamat": "Jl. Raya Oro - Oro Ombo 36",
+        "kelurahan": "Oro-Oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53280477347471, -7.891595247315976]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PESANGGRAHAN 01",
+        "alamat": "Jl. Suropati 123",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51381180176519, -7.873018696051383]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PESANGGRAHAN 02",
+        "alamat": "Jl. Cempaka Atas 1",
+        "kelurahan": "Pesanggrahan",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50158647385956, -7.884004485779767]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SIDOMULYO 01",
+        "alamat": "Jl. Bukit Berbunga 70",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52797025674151, -7.850708335459701]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SIDOMULYO 02",
+        "alamat": "Jl. Cemara Kipas 120",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52596667628266, -7.850414377844798]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SIDOMULYO 03",
+        "alamat": "Jl. Mawar Putih 141 Rt. 03 Rw. 12",
+        "kelurahan": "Sidomulyo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52354448334577, -7.842417309948372]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SISIR 01",
+        "alamat": "Jl. Arjuno 40 D",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53012625251539, -7.868848989664187]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SISIR 03",
+        "alamat": "Jl. Imam Bonjol III / 13.D",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5297675625093, -7.878041510368529]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SISIR 04",
+        "alamat": "Jl. Imam Bonjol III / 15",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52973298696105, -7.878582849792238]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SISIR 05",
+        "alamat": "Jl. Arjuna 60",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52894849444368, -7.869071191808652]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SISIR 06",
+        "alamat": "Jl. Imam Bonjol Gg. III No. 15B",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52965909243363, -7.8793093987661615]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SONGGOKERTO 01",
+        "alamat": "Jl. Trunojoyo V / 2A",
+        "kelurahan": "Songgokerto",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50558351187709, -7.864985743539105]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SONGGOKERTO 02",
+        "alamat": "Jl. Teratai II / 23",
+        "kelurahan": "Songgokerto",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50516936863372, -7.865147302119035]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SONGGOKERTO 03",
+        "alamat": "Jl. Arum Dalu 65 A",
+        "kelurahan": "Songgokerto",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.49983675660467, -7.861264755932844]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SUMBEREJO 01",
+        "alamat": "Jl. Indragiri 79",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51294173441694, -7.8555284179310005]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SUMBEREJO 02",
+        "alamat": "Jl. Indragiri 81",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [113.25351435541631, -8.119258223056534]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SUMBEREJO 03",
+        "alamat": "Jl. Metro No 22 Santrean Sumberejo Kecamatan Batu Kota Batu",
+        "kelurahan": "Sumberejo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51917431725909, -7.852740772533261]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TEMAS 01",
+        "alamat": "Jl. Patimura 23",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53852488455011, -7.883155690559832]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TEMAS 02",
+        "alamat": "Jl.Wukir VIII/37",
+        "kelurahan": "Temas",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54508252736998, -7.876131318000279]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD PLUS AL IRSYAD",
+        "alamat": "Jl. Semeru I / 8",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52737361937308, -7.869274963888684]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD-IT IBNU HAJAR",
+        "alamat": "Jl. Perum Puri Indah Gondorejo",
+        "kelurahan": "Oro-oro Ombo",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54288422954991, -7.8946765717874205]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SDIT Bina Karakter Luhur",
+        "alamat": "Jl. Argopuro No.354 Kel. Sisir Kec. Batu Kota Batu",
+        "kelurahan": "Sisir",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53468241770551, -7.876558608158476]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SDIT TAHFIDZ AL MUNAWWAR",
+        "alamat": "Jl. Melati No 11 RT.01 RW 05",
+        "kelurahan": "Songgokerto",
+        "kecamatan": "Batu",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.50617606083118, -7.868774868317782]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIN 1 Kota Batu",
+        "alamat": "Jalan Pronoyudho Dadaprejo Junrejo Kota Batu",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.57909842497277, -7.911371708563086]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS AS SALAM",
+        "alamat": "Jalan Makam Rt.03 Rw.04",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54899925598049, -7.890256932336362]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS DARUL HIKAM",
+        "alamat": "Jalan Kasan Keso No 46 Torongrejo",
+        "kelurahan": "Torongrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5505005976065, -7.881506022199006]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS ISKANDAR SULAIMAN",
+        "alamat": "Jl. Pusdik Arhanud No. 02 Sekarputih",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.58235723338755, -7.892933185308441]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS NURUL IMAN",
+        "alamat": "Jalan Langsep N0.6 Caru",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.58929655352564, -7.899699794620683]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD ISLAM AL-FALAH",
+        "alamat": "Jl. Panglima Besar Sudirman Rt.02 Rw.06",
+        "kelurahan": "Tlekung",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5388419566186, -7.9110776949191886]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BEJI 01",
+        "alamat": "Jl. Ir. Soekarno ( Ex. Jl. Raya Beji 42 )",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54825886398442, -7.891657901551282]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BEJI 02",
+        "alamat": "Jl. Sarimun V",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54768658692336, -7.894068367598698]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI DADAPREJO 01",
+        "alamat": "Jl. Martorejo 1A",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.58003099804587, -7.910827671180653]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI DADAPREJO 02",
+        "alamat": "Jl. Martorejo",
+        "kelurahan": "Dadaprejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.57264741002383, -7.908862759267924]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI JUNREJO 01",
+        "alamat": "Jl. Hasanudin 57",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55280162666244, -7.9081871672033355]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI JUNREJO 02",
+        "alamat": "Jl. RA. KARTINI NO. 27 JUNREJO",
+        "kelurahan": "Junrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55718751937013, -7.910764365006953]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI MOJOREJO 01",
+        "alamat": "Jl. Mojopahit No. 02",
+        "kelurahan": "Mojorejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5690348933408, -7.905706760897006]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI MOJOREJO 02",
+        "alamat": "Jl. Masjid No. 23",
+        "kelurahan": "Mojorejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55844908821216, -7.899811662933351]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PENDEM 01",
+        "alamat": "Jl. Drs. Moh. Hatta No. 118",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5822364471061, -7.90171419106994]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PENDEM 02",
+        "alamat": "Jl. Dr. Moh. Hatta No. 134",
+        "kelurahan": "Pendem",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.58015901029304, -7.902148161471697]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TLEKUNG 01",
+        "alamat": "Jl. Raya Tlekung 51",
+        "kelurahan": "Tlekung",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5411520338112, -7.91691003810223]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TLEKUNG 02",
+        "alamat": "Jl Raya Tlekung RT 03 RW 06",
+        "kelurahan": "Tlekung",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53846857281255, -7.911260981043707]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TORONGREJO 01",
+        "alamat": "Jl. Wukir Ratawu No. 95B",
+        "kelurahan": "Torongrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55950992194435, -7.8872492970843595]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TORONGREJO 02",
+        "alamat": "Jl. Cendana Ngukir",
+        "kelurahan": "Torongrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5697981653129, -7.892358298873966]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TORONGREJO 03",
+        "alamat": "Jl. Aji Mustofa No. 53",
+        "kelurahan": "Torongrejo",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55387337039215, -7.877998463862899]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SDI SABILUL KHOIR BEJI",
+        "alamat": "Jl. Makam No.33 RT.03 RW.04",
+        "kelurahan": "Beji",
+        "kecamatan": "Junrejo",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54875562153855, -7.889097836997847]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS BAHRUL ULUM",
+        "alamat": "Jl. Masjid 46 Banaran Bumiaji",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53649553154756, -7.853392798660026]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "MIS THORIQUL HUDA",
+        "alamat": "Jl. Raya Giripurno 01",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55456612245106, -7.863306091206669]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD ISLAM ABI",
+        "alamat": "Jl. Matasim No.3 Desa Bulukerto Rt 01 Rw.02",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53152428448946, -7.845883543947775]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD MUHAMMADIYAH 05 BATU",
+        "alamat": "Jl. Masjid 14 Banaran",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53666713122979, -7.855057853209687]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BULUKERTO 01",
+        "alamat": "Jl. Kenanga",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53170509399527, -7.842706867007447]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BULUKERTO 02",
+        "alamat": "Jl. Imam Sujono 19",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53032204508789, -7.837516444658524]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BULUKERTO 03",
+        "alamat": "Jl. Nur Hadi No. 1 Cangar Bulukerto",
+        "kelurahan": "Bulukerto",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52975948303093, -7.851462610143284]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BUMIAJI 01",
+        "alamat": "Jl. Abu Ghonaim 31",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53682278349248, -7.8567551123464145]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI BUMIAJI 02",
+        "alamat": "Jl. Kastubi No. 01",
+        "kelurahan": "Bumiaji",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53862538424067, -7.86033324991753]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GIRIPURNO 01",
+        "alamat": "Jl. Raya Giripurno 221",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.56179192859808, -7.866596389550019]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GIRIPURNO 02",
+        "alamat": "Jl. Arjuno 9",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5590159347206, -7.863663433899857]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GIRIPURNO 03",
+        "alamat": "Jl. Indrokilo No 01",
+        "kelurahan": "Giripurno",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.55257381630986, -7.862163524404879]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GUNUNGSARI 01",
+        "alamat": "Jl. Brumbung 73",
+        "kelurahan": "Gunungsari",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51441775136784, -7.841419267749089]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GUNUNGSARI 02",
+        "alamat": "Jl. Wongso 45 Pagergunung",
+        "kelurahan": "Gunungsari",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51911421458541, -7.835876100080389]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GUNUNGSARI 03",
+        "alamat": "Dsn. Kandangan",
+        "kelurahan": "Gunungsari",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.51256512487062, -7.84293720357039]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI GUNUNGSARI 04 BATU",
+        "alamat": "Jl. Argomulyo 20 Brau",
+        "kelurahan": "Gunungsari",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.49498601670543, -7.84574397248114]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PANDANREJO 01",
+        "alamat": "Jl. Raya Pandanrejo No.1A",
+        "kelurahan": "Pandanrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53629834466943, -7.863610848929121]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PANDANREJO 02",
+        "alamat": "Jl. Raya Pandanrejo 122",
+        "kelurahan": "Pandanrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.54549098755284, -7.864633575086098]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PUNTEN 01",
+        "alamat": "Jl. Raya Punten 24",
+        "kelurahan": "Punten",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52852913598407, -7.838178377852484]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI PUNTEN 02",
+        "alamat": "Jl. Anjasmoro 12",
+        "kelurahan": "Punten",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52460511951638, -7.831179623897672]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI SUMBERGONDO 01",
+        "alamat": "Jl. Raya Sumbergondo 2",
+        "kelurahan": "Sumbergondo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53040337786196, -7.832231649130551]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TULUNGREJO 01",
+        "alamat": "Jl. Diponegoro 182",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53031780072865, -7.822286153055673]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TULUNGREJO 02",
+        "alamat": "Jl. Asparagus 27 Junggo",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5270158010897, -7.799872401997736]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TULUNGREJO 03",
+        "alamat": "Jl. Raya Sumberbrantas No. 116 Dusun Lemah Putih",
+        "kelurahan": "Sumber Brantas",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.5314147326547, -7.767940553933988]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TULUNGREJO 04",
+        "alamat": "Jl. Hercules No.06, Tulungrejo, Kec. Bumiaji, Kota Batu, Jawa Timur 65336",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52358543612587, -7.798266219027664]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SD NEGERI TULUNGREJO 05",
+        "alamat": "Jl. Anjarnyoto no 01 Dusun Kekep Desa Tulungrejo",
+        "kelurahan": "Tulungrejo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.52197845801138, -7.820048684148834]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "SDN SUMBERGONDO 02",
+        "alamat": "Jl. Tegalsari 5",
+        "kelurahan": "Subergondo",
+        "kecamatan": "Bumiaji",
+        "kategori": "Infrastruktur Pendidikan",
+        "sub_kategori": "SD sederajat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [112.53379093930324, -7.818714391711977]
+      }
+    }
+  ]
+}
